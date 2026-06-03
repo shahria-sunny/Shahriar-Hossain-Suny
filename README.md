@@ -71,12 +71,9 @@ removing it first. The coke problem at 16 bar is real and documented.
 
 Aspen HYSYS · Aspen Plus · AutoCAD · Python  · Excel
 
-## Currently working on
-
-- CO₂ adsorption review paper (solid sorbents, isotherm modeling, process integration)
-- Water splitting experimental thesis 
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/shahria-sunny) · 
+[LinkedIn](https://www.linkedin.com/in/shahriarhossainsuny/) · 
+[email](sunnyshahriar3@gmail.com)
 AIChE Member ID: 009905932744
